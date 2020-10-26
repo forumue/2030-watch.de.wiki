@@ -17,6 +17,6 @@ You can follow the steps described in the [README](https://github.com/forumue/20
 
 ### Google spreadsheets as 'database'
 The following sources are relevant:
-* [Indicator catalogue](https://docs.google.com/spreadsheets/d/1R9hrOHrW9auI6nwRo9tqsBdvTcOjH7WfhLCIVWT5MRc/edit#gid=227640011) (accessible with the corresponding rights): Contains an overview of the SDGs and indicators. All indicators reference the corresponding data sheets, see column 'url'.
+* Indicator catalogue: Contains an overview of the SDGs and indicators. All indicators reference the corresponding data sheets, see column 'url'.
 * Indicators data sheets: Time series, comparison between countries, references, sources etc. are noted.
-* [SDG content](https://docs.google.com/spreadsheets/d/1v1uP4I5TSua4QaxHH8s4Ctwl5Uey7sGweewOwlspyoM/edit#gid=281781976) (restricted access) – slug, SDG color, label, description – is stored and configurable in this spreadsheet. 
+* SDG content, slug, SDG color, label, description – is stored and configurable in this spreadsheet (see Google documents of Forum Umwelt und Entwicklung). 
